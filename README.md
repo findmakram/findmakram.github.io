@@ -1,33 +1,41 @@
-# 🚀 About Me
+# findmakram.github.io
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://katherineoelsner.com/)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/)
+Source for my personal portfolio site, served by GitHub Pages.
 
-As a Frontend Software Engineer and IT Automation Specialist, I am committed to driving innovation and efficiency in the world of technology. With a passion for crafting custom solutions, I have spent my career dedicated to empowering small business owners and organizations to navigate the dynamic landscape of the digital era. My diverse skill set spans multiple programming languages, CSS preprocessors, and frameworks. This versatility allows me to craft tailored solutions that meet the unique needs of small business owners, enhancing their daily operations and bolstering their competitive edge.
+**Live site:** https://findmakram.github.io/
 
-### **Background and Expertise:**
+![Screenshot of the portfolio home page](./screenshot.png)
 
-- **Diverse Technical Skills:** My extensive background in computer systems and networks, coupled with my ability to adapt quickly to new technologies, positions me as a versatile professional in the field.
-- **Result-Oriented Problem Solver:** With a strong focus on delivering results that meet the highest standards, I tackle complex challenges with a logical and methodical approach.
+## Features
 
-### **Intentions and Goals:**
+- Hero, about, portfolio and contact sections on a single page
+- Portfolio cards and skills rendered from data files (`assets/js/data/portfolio.js`, `assets/js/data/skills.js`)
+- Project detail page (`portfolio-details.html`)
+- Contact form sent through [EmailJS](https://www.emailjs.com/) (`forms/contact.js`)
+- Résumé and certificates in `assets/certifications/`
 
-I embrace a powerful set of intentions and goals that underscore my commitment to continuous growth and contribution:
+## Tech stack
 
-- **Positive Contribution:** My primary intention is to gain knowledge of new skills and expertise, with the ultimate goal of making a positive contribution to the world. I believe in the transformative power of technology to shape a brighter future.
-- **Professional Advancement:** My goal is to employ my knowledge, skills, and expertise to launch a professional career in the software development industry. I seek opportunities that challenge me and provide room for career advancement, enabling me to make a lasting impact.
+HTML, CSS, vanilla JavaScript, Bootstrap 5 and Bootstrap Icons (vendored in `assets/vendor/`), EmailJS.
 
-## **Professional Accomplishments:**
+## Running locally
 
-One of my noteworthy achievements includes the successful development and launch of a Ship Handling Calculator app, a valuable tool for ship captains and navigators. This project involved collaboration with marine experts and resulted in a reliable, user-friendly, and essential resource for enhancing safety and efficiency in ship handling.
+```bash
+git clone https://github.com/findmakram/findmakram.github.io.git
+cd findmakram.github.io
+open index.html   # or: python3 -m http.server 8000
+```
 
-## **Collaborative Excellence:**
+## Updating content
 
-I have a track record of working with diverse clients, adapting to their unique requirements, and delivering projects that exceed their expectations. Whether it's a website, a mobile app, or an automation solution, I am dedicated to providing professional, efficient, and ethical services.
+- Add or edit projects in `assets/js/data/portfolio.js`.
+- Add or edit skills in `assets/js/data/skills.js`.
+- The EmailJS public key in `forms/contact.js` is public by design. Restrict it to this site's domain in the EmailJS dashboard.
 
-# **Conclusion:**
+## Deployment
 
-I am dedicated to the transformational power of technology and committed to using my expertise to make a positive impact in the world. As a technology enthusiast, I look forward to new challenges and opportunities to contribute, innovate, and grow.
+Pushing to `main` publishes the site through GitHub Pages.
 
-If you're interested in collaboration or would like to connect, feel free to reach out. Let's explore the possibilities of technology together and create a brighter future.
+## Author
+
+Makram Ibrahim: [findmak.com](https://www.findmak.com) · [GitHub](https://github.com/findmakram) · [LinkedIn](https://www.linkedin.com/in/mak-ibrahim/)
